@@ -6,8 +6,10 @@ target 'AnwalPaySDKNativeiOSExample' do
   use_frameworks! # Required for Flutter modules
 
   # Use Debug for simulator testing, Release for device/production
-#   pod 'amwalsdk/Debug'
-  pod 'amwalsdk/Release'
+  # CocoaPods Trunk is read-only since 2026-12-02 and stops at 1.1.114, so newer
+  # amwalsdk versions come from the podspec on their GitHub release.
+#   pod 'amwalsdk/Debug', :podspec => 'https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases/download/v1.1.125/amwalsdk.podspec'
+  pod 'amwalsdk/Release', :podspec => 'https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases/download/v1.1.125/amwalsdk.podspec'
 #   pod 'amwalsdk/Release', :path => '../amwal_pay_sdk/AnwalPaySDKNativeiOSExample/amwalsdk'
 end
 
