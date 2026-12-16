@@ -46,10 +46,16 @@ workflows:
           security find-certificate -a
       - name: Build IPA for App Store distribution
         script: |
+          # On failure, print the real xcodebuild errors: Codemagic otherwise
+          # shows only "Failed to archive" and hides them in the log artifact.
           xcode-project build-ipa \
           --workspace "$XCODE_WORKSPACE" \
           --scheme "$XCODE_SCHEME" \
-          --archive-flags="-destination 'generic/platform=iOS'"
+          --archive-flags="-destination 'generic/platform=iOS'" || {
+            echo "===== xcodebuild errors ====="
+            grep -h -E "error:|\*\* ARCHIVE FAILED" /tmp/xcodebuild_logs/*.log | sort -u | head -60
+            exit 1
+          }
     artifacts:
       - build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
