@@ -8,8 +8,8 @@ target 'AnwalPaySDKNativeiOSExample' do
   # Use Debug for simulator testing, Release for device/production
   # CocoaPods Trunk is read-only since 2026-12-02 and stops at 1.1.114, so newer
   # amwalsdk versions come from the podspec on their GitHub release.
-#   pod 'amwalsdk/Debug', :podspec => 'https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases/download/v1.1.125/amwalsdk.podspec'
-  pod 'amwalsdk/Release', :podspec => 'https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases/download/v1.1.125/amwalsdk.podspec'
+#   pod 'amwalsdk/Debug', :podspec => 'https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases/download/v1.1.126/amwalsdk.podspec'
+  pod 'amwalsdk/Release', :podspec => 'https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases/download/v1.1.126/amwalsdk.podspec'
 #   pod 'amwalsdk/Release', :path => '../amwal_pay_sdk/AnwalPaySDKNativeiOSExample/amwalsdk'
 end
 

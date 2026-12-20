@@ -14,14 +14,14 @@ AnwalPaySDK is a powerful payment processing SDK for iOS applications that enabl
 
 ```ruby
 # For release/archive builds (and devices)
-pod 'amwalsdk/Release', :podspec => 'https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases/download/v1.1.125/amwalsdk.podspec'
+pod 'amwalsdk/Release', :podspec => 'https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases/download/v1.1.126/amwalsdk.podspec'
 
 # For the iOS Simulator
-# pod 'amwalsdk/Debug', :podspec => 'https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases/download/v1.1.125/amwalsdk.podspec'
+# pod 'amwalsdk/Debug', :podspec => 'https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases/download/v1.1.126/amwalsdk.podspec'
 ```
 
 CocoaPods Trunk became read-only on 2026-12-02 and its newest `amwalsdk` is 1.1.114. Newer versions
-(1.1.125 here) are published as a podspec on the
+(1.1.126 here) are published as a podspec on the
 [GitHub release](https://github.com/amwal-pay/AnwalPaySDKNativeiOSExample/releases), so reference it with
 `:podspec` as shown. To upgrade later, change the version in the URL and run `pod update amwalsdk`.
 
